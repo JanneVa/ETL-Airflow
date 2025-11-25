@@ -1,0 +1,7 @@
+apache-airflow==2.9.2
+pendulum==3.0.0
+pandas==2.2.2
+requests==2.32.3
+pyarrow==17.0.0
+plotly==5.24.1
+reverse_geocoder==1.5.1

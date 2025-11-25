@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+
+# Airflow
+airflow_home/
+*.db
+*.log
+logs/
+plugins/__pycache__/
+
+# Datos
+data/raw/*
+data/tmp/*
+data/processed/*
+data/export/*
+!data/raw/.gitkeep
+!data/tmp/.gitkeep
+!data/processed/.gitkeep
+!data/export/.gitkeep
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.env
+.airflow-initialized
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+
